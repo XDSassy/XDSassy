@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi I’m currently learning how to code if anyones got any aadvice im all ears.
 
 <!--
 **XDSassy/XDSassy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
